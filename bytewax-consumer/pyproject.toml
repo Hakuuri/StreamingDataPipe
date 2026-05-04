@@ -1,0 +1,18 @@
+[project]
+name = "bytewax-consumer"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "bytewax[kafka]>=0.21.1",
+    "kafka-python>=2.0.2",
+    "numpy>=2.2.6",
+    "pandas>=2.3.3",
+    "pillow>=12.1.0",
+    "pymupdf>=1.26.7",
+    "pyspark==4.0.1",
+    "pytesseract>=0.3.13",
+    "pytest>=8.3.4",
+    "python-multipart>=0.0.22",
+]
