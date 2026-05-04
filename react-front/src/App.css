@@ -1,0 +1,86 @@
+.app-shell {
+  width: min(900px, 100%);
+  margin: 0 auto;
+  padding: 40px 20px;
+  box-sizing: border-box;
+}
+
+.panel {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 24px;
+  text-align: left;
+  background: color-mix(in srgb, var(--bg), transparent 2%);
+}
+
+.subtitle {
+  margin: 0 0 24px;
+}
+
+.qa-form {
+  display: grid;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.field {
+  display: grid;
+  gap: 8px;
+}
+
+.field span {
+  color: var(--text-h);
+  font-weight: 500;
+}
+
+input[type='file'],
+textarea,
+button {
+  font: inherit;
+}
+
+textarea,
+input[type='file'] {
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px 12px;
+  box-sizing: border-box;
+  background: var(--bg);
+  color: var(--text-h);
+}
+
+button {
+  justify-self: start;
+  border: 1px solid var(--accent-border);
+  background: var(--accent-bg);
+  color: var(--text-h);
+  border-radius: 8px;
+  padding: 10px 16px;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.error {
+  color: #d63638;
+  margin: 0 0 12px;
+}
+
+.result textarea {
+  min-height: 260px;
+  resize: vertical;
+}
+
+@media (max-width: 720px) {
+  .app-shell {
+    padding: 24px 14px;
+  }
+
+  .panel {
+    padding: 16px;
+  }
+}
